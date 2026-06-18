@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="45dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Comunidade"
+            android:textColor="@color/text_primary"
+            android:textSize="34sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Veja o que a comunidade está ouvindo"
+            android:textColor="@color/text_secondary"
+            android:textSize="16sp"
+            android:paddingTop="4dp"
+            android:paddingBottom="18dp"/>
+
+        <Button
+            android:id="@+id/btnNovaPostagem"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="+ Fazer postagem"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:backgroundTint="@color/neon_pink"/>
+
+        <Button
+            android:id="@+id/btnVerUsuarios"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Ver usuários"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:backgroundTint="@color/neon_purple"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnSugestoes"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="✨ Sugestões para seguir"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:backgroundTint="@color/neon_magenta"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerFeed"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:clipToPadding="false"/>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/background_secondary"
+        app:itemIconTint="@color/neon_pink"
+        app:itemTextColor="@color/neon_pink"
+        app:menu="@menu/bottom_menu"/>
+
+</LinearLayout>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="1dp"
+    android:background="#121212">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="45dp">
+
+    <TextView
+        android:text="Nova Postagem"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="25sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="O que você achou dessa faixa?"
+        android:textColor="#AAAAAA"
+        android:textSize="16sp"
+        android:paddingTop="6dp"
+        android:paddingBottom="20dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="@color/background_secondary">
+
+            <EditText
+                android:id="@+id/edtMusica"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Nome da música"
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_hint"
+                android:background="@android:color/transparent"
+                android:paddingHorizontal="20dp"/>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="@color/background_secondary">
+
+            <EditText
+                android:id="@+id/edtComentario"
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:layout_marginTop="1dp"
+                android:gravity="top"
+                android:hint="Compartilhe sua opinião..."
+                android:inputType="textMultiLine"
+                android:maxLines="5"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#99B8CF"
+                android:padding="18dp"
+                android:backgroundTint="#8A3DFF"/>
+
+            <TextView
+                android:id="@+id/txtContador"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0/200"
+                android:textColor="@color/text_secondary"
+                android:layout_gravity="end"
+                android:layout_marginTop="4dp"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    <Button
+        android:id="@+id/btnPostar"
+        android:text="Publicar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="36dp"
+        android:backgroundTint="#D62CFF"/>
+
+    </LinearLayout>
+
+    </ScrollView>
+
+    <!-- MENU INFERIOR FIXO -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        app:itemIconTint="@color/neon_pink"
+        app:itemTextColor="@color/neon_pink"
+        app:menu="@menu/bottom_menu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/background_secondary" />
+
+</LinearLayout>
+
+
+

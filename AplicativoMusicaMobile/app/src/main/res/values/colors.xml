@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- BACKGROUNDS -->
+
+    <color name="background_primary">#050505</color>
+    <color name="background_secondary">#120024</color>
+
+    <!-- NEON COLORS -->
+
+    <color name="neon_pink">#FF3D8E</color>
+    <color name="neon_magenta">#D62CFF</color>
+    <color name="neon_purple">#8A3DFF</color>
+    <color name="neon_blue">#5B5BFF</color>
+    <color name="neon_orange">#FF7A59</color>
+
+    <!-- TEXT -->
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="text_hint">#99B8CF</color>
+
+</resources>
+

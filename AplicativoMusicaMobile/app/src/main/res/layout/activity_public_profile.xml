@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/background_primary"
+    android:padding="28dp">
+
+    <ImageView
+        android:id="@+id/imgPerfilPublico"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"
+        android:src="@drawable/logo"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:id="@+id/txtNomePublico"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nome"
+        android:textColor="@color/text_primary"
+        android:textSize="28sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/txtEmailPublico"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="email@email.com"
+        android:textColor="@color/text_secondary"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/txtBioPublica"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bio"
+        android:textColor="@color/text_primary"
+        android:layout_marginTop="16dp"/>
+
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:cardBackgroundColor="@color/background_secondary"
+        app:cardCornerRadius="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/txtStatsPublico"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Posts: 0 | Curtidas: 0"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/txtSeguidoresPublico"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Seguidores: 0 | Seguindo: 0"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:id="@+id/txtGeneroFavoritoPublico"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gênero favorito: carregando..."
+                android:textColor="@color/text_primary"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/txtArtistaFavoritoPublico"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Artista favorito: carregando..."
+                android:textColor="@color/text_primary"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:id="@+id/txtMusicaFavoritaPublico"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Música favorita: carregando..."
+                android:textColor="@color/text_primary"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <Button
+        android:id="@+id/btnSeguir"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Seguir"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:backgroundTint="@color/neon_purple"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnVerCompatibilidadePublica"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Ver Compatibilidade Musical"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold"
+        android:backgroundTint="@color/neon_pink"
+        android:layout_marginTop="16dp"/>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        app:cardBackgroundColor="@color/background_secondary"
+        app:cardCornerRadius="20dp">
+
+        <TextView
+            android:id="@+id/txtCompatibilidadePublica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="20dp"
+            android:text="Compatibilidade não calculada"
+            android:textColor="@color/neon_pink"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+    </com.google.android.material.card.MaterialCardView>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Postagens"
+        android:textStyle="bold"
+        android:textSize="22sp"
+        android:textColor="@color/neon_pink"
+        android:layout_marginTop="24dp"/>
+
+    <TextView
+        android:id="@+id/txtSemPostagens"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Este usuário ainda não publicou recomendações."
+        android:textColor="@color/text_secondary"
+        android:visibility="gone"
+        android:layout_marginTop="12dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerPostagensPublicas"
+        android:layout_width="match_parent"
+        android:layout_height="500dp"
+        android:layout_marginTop="12dp"/>
+
+
+
+</LinearLayout>

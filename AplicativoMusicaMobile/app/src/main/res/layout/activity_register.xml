@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050505">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:gravity="center_horizontal">
+
+        <!-- LOGO -->
+
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/logo"
+            android:scaleType="fitCenter"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- TITULO -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Criar Conta"
+            android:textColor="#FFFFFF"
+            android:textSize="36sp"
+            android:textStyle="bold"/>
+
+        <!-- SUBTITULO -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Entre na comunidade musical"
+            android:textColor="#AAAAAA"
+            android:textSize="16sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="40dp"/>
+
+        <!-- NOME -->
+
+        <EditText
+            android:id="@+id/edtNome"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="Nome"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#99B8CF"
+            android:padding="18dp"
+            android:backgroundTint="#8A3DFF"
+            android:background="@android:drawable/edit_text"/>
+
+        <!-- EMAIL -->
+
+        <EditText
+            android:id="@+id/edtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="Email"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#99B8CF"
+            android:inputType="textEmailAddress"
+            android:padding="18dp"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="#8A3DFF"
+            android:background="@android:drawable/edit_text"/>
+
+        <!-- SENHA -->
+
+        <EditText
+            android:id="@+id/edtSenha"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="Senha"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#99B8CF"
+            android:inputType="textPassword"
+            android:padding="18dp"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="#8A3DFF"
+            android:background="@android:drawable/edit_text"/>
+
+        <!-- BOTÃO CADASTRO -->
+
+        <Button
+            android:id="@+id/btnCadastrar"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="CRIAR CONTA"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="36dp"
+            android:backgroundTint="#D62CFF"/>
+
+        <!-- LOGIN -->
+
+        <TextView
+            android:id="@+id/txtLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Já possui conta? Entrar"
+            android:textColor="#FF3D8E"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingTop="32dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
